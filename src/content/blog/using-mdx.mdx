@@ -4,6 +4,91 @@ description: 'Lorem ipsum dolor sit amet'
 pubDate: 'Jun 01 2024'
 heroImage: '../../assets/blog-placeholder-5.jpg'
 ---
+---
+# src/content/blog/my-first-static-site.mdx
+# Drop this in: src/content/blog/my-first-static-site.mdx
+# (or src/pages/blog/my-first-static-site.mdx if not using content collections)
+
+layout: ../../layouts/BlogPostLayout.astro
+title: "Building My First Static Site"
+description: "I started from zero with no idea what I was doing. Here's what I built, why I made each choice, and what I'd do differently."
+date: "April 2025"
+category: "Learning in Public"
+tags: ["Astro", "HTML", "CSS", "Learning"]
+---
+
+import CaseStudyBlock from '../../components/CaseStudyBlock.astro'
+import Learnings from '../../components/Learnings.astro'
+
+{/* ── BLOCK 1 ── */}
+<CaseStudyBlock
+  image="/images/blog/my-first-site/screenshot.png"
+  imageAlt="My first HTML file open in VS Code"
+  imageCaption="The very first HTML file I ever saved. Messy, but mine."
+  label="The starting point"
+  title="Just an empty text file and a browser."
+  quote="I chose this approach because I wanted to understand what was actually happening before I added any tools on top."
+>
+  I started with nothing — not even a code editor. I typed HTML into a plain
+  text file, saved it as .html, and opened it in Chrome. That was the beginning.
+
+  The first thing I noticed was how satisfying it is to type something and
+  immediately see it appear on screen. No compile step, no server — just you
+  and the browser having a conversation.
+
+  Looking back, starting this bare was the best decision I made. Every tool
+  I've added since has been because I understood the problem it solved.
+</CaseStudyBlock>
+
+{/* ── BLOCK 2 (flipped) ── */}
+<CaseStudyBlock
+  image="/images/blog/my-first-site/figma.png"
+  imageAlt="My Figma layout file"
+  imageCaption="My Figma file — probably too detailed for a first site, but it helped me think."
+  label="Design decisions"
+  title="Why I designed in Figma first."
+  flip={true}
+  quote="Designing in Figma first meant I never had to make creative decisions while also debugging CSS."
+>
+  I knew I'd waste time coding something I wasn't sure about visually. So I
+  spent a week in Figma before writing a single line of CSS.
+
+  The constraint I gave myself: two fonts maximum, one accent color, and a lot
+  of whitespace. Simple rules that made every decision easier.
+
+  If I could go back, I'd spend even more time in Figma. The closer your design
+  file is to what you want, the smoother the build goes.
+</CaseStudyBlock>
+
+{/* ── BLOCK 3 ── */}
+<CaseStudyBlock
+  image="/images/blog/my-first-site/astro.png"
+  imageAlt="Astro dev server running in terminal"
+  imageCaption="Seeing npm run dev work for the first time was genuinely exciting."
+  label="The framework choice"
+  title="Why I chose Astro over everything else."
+  quote="The zero-JS-by-default philosophy matched exactly what I was trying to build: something fast, simple, and honest."
+>
+  I looked at several options. Next.js felt like too much — I didn't need React,
+  I just wanted fast pages. Jekyll felt old. Hugo was fast but the templating
+  confused me.
+
+  Astro clicked because it let me write plain HTML and CSS inside .astro files.
+  It wasn't teaching me a new paradigm — it was organizing what I already knew.
+
+  And file-based routing is intuitive in a way that felt almost too easy.
+  Drop a file in /pages/ and it becomes a page. That's it.
+</CaseStudyBlock>
+
+{/* ── LEARNINGS ── */}
+<Learnings
+  title="Three things I'd tell myself at the start."
+  items={[
+    "Start with plain HTML and CSS before touching any framework. The basics first make every tool more intuitive later.",
+    "Design before you code. Time in Figma is never wasted — it removes creative decisions from the coding process.",
+    "Ship something ugly. The first version doesn't have to be perfect. Getting something live teaches you more than any tutorial.",
+  ]}
+/>
 
 This theme comes with the [@astrojs/mdx](https://docs.astro.build/en/guides/integrations-guide/mdx/) integration installed and configured in your `astro.config.mjs` config file. If you prefer not to use MDX, you can disable support by removing the integration from your config file.
 
